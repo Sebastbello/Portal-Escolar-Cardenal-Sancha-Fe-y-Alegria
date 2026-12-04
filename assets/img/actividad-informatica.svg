@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" rx="20" fill="#0f4c81"/>
+  <circle cx="670" cy="110" r="95" fill="#dc2626" fill-opacity="0.85"/>
+  <circle cx="615" cy="145" r="65" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="56" y="64" width="210" height="32" rx="16" fill="#dc2626"/>
+  <text x="161" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">FORMACIÓN TÉCNICA</text>
+  <text x="56" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">Laboratorios e Informática</text>
+  <text x="56" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#dbeafe">Desarrollo de Aplicaciones, Redes y Competencias Digitales</text>
+  <rect x="56" y="246" width="688" height="130" rx="14" fill="#ffffff" fill-opacity="0.1"/>
+  <text x="84" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Liceo Técnico Profesional Cardenal Sancha — Fe y Alegría</text>
+  <text x="84" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#e2e8f0">Proyectos estudiantiles, prácticas de laboratorio y aprendizaje colaborativo en Sabana Perdida.</text>
+</svg>

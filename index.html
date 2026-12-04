@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardenal Sancha · Fe y Alegría | Portal Educativo</title>
+  <meta name="description" content="Portal educativo del Centro Cardenal Sancha — Fe y Alegría en Sabana Perdida, cerca del Barrio Libertad, Santo Domingo Norte." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="shortcut icon" href="assets/img/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Encabezado institucional -->
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <div class="brand-group">
+        <img src="assets/img/logo-feyalegria.jpg" alt="Emblema Fe y Alegría" class="brand-logo" width="44" height="44" />
+        <div class="brand-text">
+          <span class="brand-title">Cardenal Sancha · Fe y Alegría</span>
+          <span class="brand-subtitle">Sabana Perdida · Próximo al Barrio Libertad</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <button type="button" class="nav-btn active" data-section="inicio">Inicio</button>
+        <button type="button" class="nav-btn" data-section="escuela">Centro y Actividades</button>
+        <button type="button" class="nav-btn" data-section="himnos">Himnos y Audios</button>
+        <button type="button" class="nav-btn" data-section="multimedia">Videos, Audios e Imágenes</button>
+        <button type="button" class="nav-btn" data-section="recursos">Enlaces</button>
+        <button type="button" class="nav-btn" data-section="configuracion">Configuración</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span id="networkBadge" class="net-pill online" title="Estado de conexión">● En línea</span>
+        <button type="button" id="themeToggleBtn" class="theme-btn" aria-label="Alternar tema claro y oscuro">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeText" class="hide-mobile">Modo Oscuro</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="menu-toggle-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <div class="container mobile-drawer-grid">
+        <button type="button" class="nav-btn active" data-section="inicio">Inicio</button>
+        <button type="button" class="nav-btn" data-section="escuela">Centro y Actividades</button>
+        <button type="button" class="nav-btn" data-section="himnos">Himnos y Audios</button>
+        <button type="button" class="nav-btn" data-section="multimedia">Videos, Audios e Imágenes</button>
+        <button type="button" class="nav-btn" data-section="recursos">Enlaces</button>
+        <button type="button" class="nav-btn" data-section="configuracion">Configuración</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de búsqueda y filtro unificado -->
+  <section class="search-bar-wrap" aria-label="Buscador del portal">
+    <div class="container search-bar-inner">
+      <div class="search-input-group">
+        <span class="search-glyph" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="portalSearchInput"
+          class="search-input"
+          placeholder="Buscar actividades, himnos, videos, audios, imágenes o enlaces..."
+          aria-label="Buscar en el portal"
+          autocomplete="off"
+        />
+        <button type="button" id="clearSearchBtn" class="clear-btn" aria-label="Limpiar búsqueda" hidden>✕</button>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- Aviso de estado -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite" hidden>
+    <div class="container toast-inner">
+      <span id="toastMessage"></span>
+      <button type="button" id="closeToastBtn" class="toast-close" aria-label="Cerrar notificación">✕</button>
+    </div>
+  </div>
+
+  <main id="contenido-principal" class="main-wrap" tabindex="-1">
+    <!-- Resultados de búsqueda -->
+    <section id="section-busqueda" class="portal-section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Búsqueda Instantánea</span>
+            <h2 id="searchCountTitle">Resultados</h2>
+          </div>
+          <button type="button" id="resetFilterBtn" class="btn btn-secondary">Volver a la vista normal</button>
+        </div>
+        <div id="searchResultsContainer" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 1. INICIO -->
+    <section id="section-inicio" class="portal-section active-section">
+      <div class="container">
+        <div class="hero-fya">
+          <div class="hero-content">
+            <div class="fya-pill">
+              <img src="assets/img/logo-feyalegria.jpg" alt="" width="22" height="22" class="pill-logo" />
+              <span>Movimiento de Educación Popular · Fe y Alegría</span>
+            </div>
+            <h1>Centro Educativo Cardenal Sancha</h1>
+            <p class="hero-lead">
+              Comunidad educativa ubicada en <strong>Sabana Perdida, Santo Domingo Norte</strong>, en las cercanías del
+              <strong>Barrio Libertad</strong>. Un portal rápido, disponible localmente en todo momento y preparado para
+              reproducir himnos patrios, videos educativos, galerías fotográficas y actividades escolares.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-primary" data-nav-target="multimedia">Ver Videos, Audios e Imágenes</button>
+              <button type="button" class="btn btn-secondary" data-nav-target="himnos">Himnos Patrios RD</button>
+              <button type="button" class="btn btn-outline" data-nav-target="escuela">Temas y Actividades</button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img src="assets/img/banner-feyalegria.svg" alt="Representación institucional Fe y Alegría Cardenal Sancha" class="hero-banner-img" />
+          </div>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-box">
+            <span class="metric-label">Identidad Institucional</span>
+            <strong class="metric-value">Fe y Alegría RD</strong>
+            <span class="metric-sub">Corazón solidario y educación integral</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">Disponibilidad Base</span>
+            <strong class="metric-value ok-text">Disponible</strong>
+            <span class="metric-sub">Imágenes, estructura y letras sin conexión</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">Videos y Audios Web</span>
+            <strong id="statMediaTotal" class="metric-value">0</strong>
+            <span class="metric-sub">Reproductores con control de volumen y velocidad</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">Integridad del Portal</span>
+            <strong id="statHealthText" class="metric-value ok-text">Verificada</strong>
+            <span id="statLastSync" class="metric-sub">Actualización continua activa</span>
+          </div>
+        </div>
+
+        <!-- Vista rápida de videos destacados con reproductor completo -->
+        <div class="block-spacer">
+          <div class="section-head">
+            <div>
+              <span class="kicker">Contenido Audiovisual Destacado</span>
+              <h2>Videos Educativos y Patrios</h2>
+            </div>
+            <button type="button" class="btn btn-outline" data-nav-target="multimedia">Ir a toda la galería multimedia →</button>
+          </div>
+          <div id="featuredVideosGrid" class="videos-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CENTRO Y ACTIVIDADES -->
+    <section id="section-escuela" class="portal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Vida Escolar · Sabana Perdida (Barrio Libertad)</span>
+            <h2>Temas de la Escuela, Misión y Actividades</h2>
+            <p class="section-desc">
+              Conoce los pilares formativos de Fe y Alegría en el Centro Cardenal Sancha y las actividades académicas,
+              cívicas y tecnológicas que fortalecen a nuestros estudiantes.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card-surface">
+            <img src="assets/img/logo-feyalegria.jpg" alt="Identidad Fe y Alegría" class="card-thumb-contain" />
+            <span class="tag-fya">Identidad Fe y Alegría</span>
+            <h3>Educación Popular y Transformación Social</h3>
+            <p>
+              Inspirados en el carisma de Fe y Alegría, impulsamos una educación de calidad centrada en la persona,
+              la justicia, la solidaridad y el compromiso con las familias de Sabana Perdida y el Barrio Libertad.
+            </p>
+          </article>
+
+          <article class="card-surface">
+            <img src="assets/img/actividad-informatica.svg" alt="Formación Técnica e Informática" class="card-thumb-cover" />
+            <span class="tag-blue">Áreas Técnicas</span>
+            <h3>Desarrollo de Aplicaciones e Informática</h3>
+            <p>
+              Formación práctica en programación, redes de datos, soporte técnico, herramientas digitales y proyectos
+              tecnológicos aplicados a las necesidades de la comunidad educativa.
+            </p>
+          </article>
+
+          <article class="card-surface">
+            <img src="assets/img/actividad-civica.svg" alt="Actos Cívicos y Patrióticos" class="card-thumb-cover" />
+            <span class="tag-fya">Formación Ciudadana</span>
+            <h3>Actos Cívicos, Cultura y Valores Patrios</h3>
+            <p>
+              Celebración de efemérides dominicanas, izamiento de bandera, entonación de los himnos patrios, ferias
+              científicas, jornadas deportivas y encuentros culturales estudiantiles.
+            </p>
+          </article>
+        </div>
+
+        <div class="schedule-card">
+          <h3>Actividades Periódicas del Centro</h3>
+          <div class="activities-list">
+            <div class="activity-row">
+              <span class="activity-badge">Cívica</span>
+              <div>
+                <strong>Acto Matutino y Símbolos Patrios</strong>
+                <p>Entonación del Himno Nacional Dominicano y reflexión de valores de Fe y Alegría.</p>
+              </div>
+            </div>
+            <div class="activity-row">
+              <span class="activity-badge">Técnica</span>
+              <div>
+                <strong>Muestras de Proyectos de Informática y Redes</strong>
+                <p>Exposición de software educativo, mantenimiento de equipos y soluciones web desarrolladas por estudiantes.</p>
+              </div>
+            </div>
+            <div class="activity-row">
+              <span class="activity-badge">Comunidad</span>
+              <div>
+                <strong>Escuela de Familias y Convivencia en Sabana Perdida</strong>
+                <p>Integración entre docentes, estudiantes y familias del entorno cercano al Barrio Libertad.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HIMNOS PATRIOS Y AUDIOS OFICIALES -->
+    <section id="section-himnos" class="portal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">República Dominicana · Símbolos Patrios</span>
+            <h2>Himnos Patrios y Audios Oficiales</h2>
+            <p class="section-desc">
+              Escucha el Himno Nacional Dominicano en su versión completa y en su versión corta para actos y ceremonias
+              oficiales, junto a los himnos de los Padres de la Patria.
+            </p>
+          </div>
+        </div>
+
+        <div class="anthems-shell">
+          <aside id="anthemTabsList" class="anthem-nav" aria-label="Seleccionar himno patrio"></aside>
+          <article id="anthemDetailPane" class="anthem-panel" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN DEDICADA: VIDEOS, AUDIOS E IMÁGENES -->
+    <section id="section-multimedia" class="portal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Centro Multimedia Integrado</span>
+            <h2>Videos, Audios e Imágenes</h2>
+            <p class="section-desc">
+              Todos los videos inician en silencio (mute) por defecto para evitar interrupciones. Puedes activar el sonido,
+              subir o bajar el volumen, cambiar la velocidad de reproducción y adelantar o retroceder 10 segundos.
+            </p>
+          </div>
+          <div class="header-btn-row">
+            <button type="button" id="btnShowVideoForm" class="btn btn-primary">+ Agregar Video Web</button>
+            <button type="button" id="btnShowMediaForm" class="btn btn-secondary">+ Agregar Audio o Imagen</button>
+          </div>
+        </div>
+
+        <!-- Formulario agregar video web -->
+        <div id="videoFormCard" class="drawer-form" hidden>
+          <div class="drawer-form-head">
+            <h3>Agregar Video desde Enlace Web</h3>
+            <button type="button" class="close-drawer-btn" data-close-drawer="videoFormCard" aria-label="Cerrar">✕</button>
+          </div>
+          <form id="newVideoForm" class="form-grid">
+            <div class="field">
+              <label for="inVideoTitle">Título del video</label>
+              <input type="text" id="inVideoTitle" required placeholder="Ej. Actividad Fe y Alegría o Himno Patrio" />
+            </div>
+            <div class="field">
+              <label for="inVideoCategory">Tema o categoría</label>
+              <input type="text" id="inVideoCategory" placeholder="Ej. Fe y Alegría / Himnos / Actividad Escolar" />
+            </div>
+            <div class="field span-2">
+              <label for="inVideoUrl">Enlace del video (YouTube, youtu.be o .mp4/.webm)</label>
+              <input type="url" id="inVideoUrl" required placeholder="https://www.youtube.com/watch?v=..." />
+            </div>
+            <div class="field span-2">
+              <label for="inVideoDesc">Descripción</label>
+              <input type="text" id="inVideoDesc" placeholder="Breve descripción del contenido del video" />
+            </div>
+            <div class="form-btns span-2">
+              <button type="submit" class="btn btn-primary">Guardar Video</button>
+              <button type="button" class="btn btn-outline" data-close-drawer="videoFormCard">Cancelar</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Formulario agregar audio o imagen -->
+        <div id="mediaFormCard" class="drawer-form" hidden>
+          <div class="drawer-form-head">
+            <h3>Agregar Audio Web o Imagen Local/Web</h3>
+            <button type="button" class="close-drawer-btn" data-close-drawer="mediaFormCard" aria-label="Cerrar">✕</button>
+          </div>
+          <form id="newMediaForm" class="form-grid">
+            <div class="field">
+              <label for="inMediaKind">Tipo de recurso</label>
+              <select id="inMediaKind">
+                <option value="image">Imagen / Fotografía</option>
+                <option value="audio">Audio (.mp3 / .ogg / enlace web)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="inMediaTitle">Título</label>
+              <input type="text" id="inMediaTitle" required placeholder="Ej. Foto del acto o Audio oficial" />
+            </div>
+            <div class="field span-2">
+              <label for="inMediaSrc">Ruta local (assets/img/...) o enlace web (https://...)</label>
+              <input type="text" id="inMediaSrc" required placeholder="assets/img/mi-foto.jpg o https://..." />
+            </div>
+            <div class="field span-2">
+              <label for="inMediaDesc">Descripción</label>
+              <input type="text" id="inMediaDesc" placeholder="Detalles sobre el archivo multimedia" />
+            </div>
+            <div class="form-btns span-2">
+              <button type="submit" class="btn btn-primary">Guardar Recurso</button>
+              <button type="button" class="btn btn-outline" data-close-drawer="mediaFormCard">Cancelar</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Subsección Videos -->
+        <div class="media-block">
+          <div class="subhead-row">
+            <h3>Videos Educativos y Patrios (Reproductor con Mute por Defecto, Volumen, Velocidad y ±10s)</h3>
+            <span id="badgeVideosTotal" class="pill-counter">0 videos</span>
+          </div>
+          <div id="allVideosGrid" class="videos-grid"></div>
+        </div>
+
+        <!-- Subsección Audios -->
+        <div class="media-block">
+          <div class="subhead-row">
+            <h3>Pistas de Audio Oficiales y Escolares</h3>
+            <span id="badgeAudiosTotal" class="pill-counter">0 audios</span>
+          </div>
+          <div id="allAudiosGrid" class="cards-grid"></div>
+        </div>
+
+        <!-- Subsección Imágenes Locales -->
+        <div class="media-block">
+          <div class="subhead-row">
+            <h3>Galería de Imágenes Locales (Disponibles Sin Internet)</h3>
+            <span id="badgeImagesTotal" class="pill-counter">0 imágenes</span>
+          </div>
+          <div id="allImagesGrid" class="cards-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ENLACES -->
+    <section id="section-recursos" class="portal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Directorio Institucional</span>
+            <h2>Enlaces Oficiales y Recursos Académicos</h2>
+            <p class="section-desc">Accesos directos a plataformas de Fe y Alegría, el Ministerio de Educación y fuentes oficiales.</p>
+          </div>
+          <button type="button" id="btnShowLinkForm" class="btn btn-primary">+ Agregar Enlace</button>
+        </div>
+
+        <div id="linkFormCard" class="drawer-form" hidden>
+          <div class="drawer-form-head">
+            <h3>Registrar Nuevo Enlace</h3>
+            <button type="button" class="close-drawer-btn" data-close-drawer="linkFormCard" aria-label="Cerrar">✕</button>
+          </div>
+          <form id="newLinkForm" class="form-grid">
+            <div class="field">
+              <label for="inLinkTitle">Nombre del enlace</label>
+              <input type="text" id="inLinkTitle" required placeholder="Ej. Fe y Alegría República Dominicana" />
+            </div>
+            <div class="field">
+              <label for="inLinkCat">Categoría</label>
+              <select id="inLinkCat">
+                <option value="Fe y Alegría">Fe y Alegría</option>
+                <option value="Educación RD">Educación RD</option>
+                <option value="Símbolos Patrios">Símbolos Patrios</option>
+                <option value="Comunidad">Comunidad</option>
+              </select>
+            </div>
+            <div class="field span-2">
+              <label for="inLinkUrl">URL (https://...)</label>
+              <input type="url" id="inLinkUrl" required placeholder="https://..." />
+            </div>
+            <div class="field span-2">
+              <label for="inLinkDesc">Descripción</label>
+              <input type="text" id="inLinkDesc" placeholder="Breve descripción del sitio" />
+            </div>
+            <div class="form-btns span-2">
+              <button type="submit" class="btn btn-primary">Guardar Enlace</button>
+              <button type="button" class="btn btn-outline" data-close-drawer="linkFormCard">Cancelar</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="linksCardsGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. CONFIGURACIÓN -->
+    <section id="section-configuracion" class="portal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Ajustes del Sistema</span>
+            <h2>Configuración, Tema y Mantenimiento Continuo</h2>
+            <p class="section-desc">
+              Controla el tema claro/oscuro sincronizado en todo el portal, la accesibilidad, el estado sin conexión
+              y la verificación automática de integridad de datos.
+            </p>
+          </div>
+        </div>
+
+        <div class="settings-two-col">
+          <article class="card-surface">
+            <h3>Apariencia Coordinada (Claro / Oscuro)</h3>
+            <div class="setting-item">
+              <div>
+                <strong>Tema del portal</strong>
+                <p>Adapta colores, bordes, tarjetas, reproductores y textos en todas las secciones.</p>
+              </div>
+              <button type="button" id="settingsThemeToggle" class="btn btn-primary">Alternar Claro / Oscuro</button>
+            </div>
+
+            <div class="setting-item">
+              <div>
+                <strong>Escala de lectura</strong>
+                <p>Cambia el tamaño general de la tipografía.</p>
+              </div>
+              <div class="btn-row">
+                <button type="button" class="btn btn-outline scale-choice" data-scale="normal">Normal (100%)</button>
+                <button type="button" class="btn btn-outline scale-choice" data-scale="large">Amplia (110%)</button>
+              </div>
+            </div>
+
+            <div class="setting-item">
+              <div>
+                <strong>Reducir transiciones</strong>
+                <p>Optimiza el rendimiento visual en equipos con pocos recursos.</p>
+              </div>
+              <label class="toggle-switch">
+                <input type="checkbox" id="chkReducedMotion" />
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+          </article>
+
+          <article class="card-surface">
+            <h3>Disponibilidad Offline y Base de Datos</h3>
+            <div class="setting-item">
+              <div>
+                <strong>Autoreparación continua</strong>
+                <p>Comprueba periódicamente que no existan registros dañados ni enlaces rotos en la DB local.</p>
+              </div>
+              <label class="toggle-switch">
+                <input type="checkbox" id="chkAutoHeal" checked />
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+
+            <div class="setting-item">
+              <div>
+                <strong>Verificación manual inmediata</strong>
+                <p>Valida secciones, recursos locales y caché de almacenamiento.</p>
+              </div>
+              <button type="button" id="btnVerifyNow" class="btn btn-secondary">Comprobar Ahora</button>
+            </div>
+
+            <div class="setting-item">
+              <div>
+                <strong>Respaldo de datos (JSON)</strong>
+                <p>Exporta o restaura tus videos, audios, imágenes y enlaces configurados.</p>
+              </div>
+              <div class="btn-row">
+                <button type="button" id="btnExportJson" class="btn btn-outline">Exportar</button>
+                <label for="inputImportJson" class="btn btn-outline file-btn">Importar</label>
+                <input type="file" id="inputImportJson" accept=".json,application/json" hidden />
+              </div>
+            </div>
+
+            <div class="setting-item">
+              <div>
+                <strong>Restaurar valores de fábrica</strong>
+                <p>Vuelve a cargar los videos, audios e imágenes predeterminados del centro.</p>
+              </div>
+              <button type="button" id="btnResetFactory" class="btn btn-danger">Restaurar</button>
+            </div>
+          </article>
+        </div>
+
+        <article class="card-surface log-card">
+          <h3>Estado y Registro de Verificación</h3>
+          <ul id="healthLogList" class="health-log-list"></ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo-feyalegria.jpg" alt="Fe y Alegría" width="36" height="36" class="footer-logo" />
+        <div>
+          <strong>Centro Educativo Cardenal Sancha — Fe y Alegría</strong>
+          <p>Sabana Perdida, Santo Domingo Norte (cerca del Barrio Libertad) · República Dominicana</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <span>Educación Popular y Promoción Social · Fe y Alegría RD</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Visor de imagen ampliada -->
+  <dialog id="imageLightbox" class="lightbox-dialog">
+    <div class="lightbox-inner">
+      <div class="lightbox-top">
+        <strong id="lightboxTitle">Imagen del Centro</strong>
+        <button type="button" id="closeLightboxBtn" class="btn btn-secondary btn-sm">Cerrar ✕</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" class="lightbox-full-img" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/db.js"></script>
+  <script src="assets/js/player.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "http:" || location.protocol === "https:")) {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    }
+  </script>
+</body>
+</html>

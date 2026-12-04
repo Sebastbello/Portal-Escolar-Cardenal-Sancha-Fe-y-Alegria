@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" rx="20" fill="#991b1b"/>
+  <path d="M0 320 Q 400 220 800 320 L 800 450 L 0 450 Z" fill="#0f4c81"/>
+  <rect x="56" y="64" width="220" height="32" rx="16" fill="#ffffff" fill-opacity="0.2"/>
+  <text x="166" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">VALORES Y PATRIA</text>
+  <text x="56" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">Actos Cívicos y Cultura</text>
+  <text x="56" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#fee2e2">Homenaje a los Símbolos Patrios y Convivencia Escolar</text>
+  <text x="56" y="385" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">Sabana Perdida · Sector próximo al Barrio Libertad · Santo Domingo Norte</text>
+</svg>
